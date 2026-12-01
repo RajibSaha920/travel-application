@@ -143,7 +143,7 @@ const Footer = () => {
           <div className="space-y-4 text-center sm:text-left">
            
 
-            facebook.com/share/1CdY1hn9wy/
+
 
             <div className="mt-6 space-y-3">
               <p className="text-sm text-white/80">+97 5773280041</p>
@@ -161,7 +161,7 @@ const Footer = () => {
               </p>
 
               <p className="cursor-pointer text-sm text-white/80 hover:text-white">
-                <Link href="/linkedin" className="text-gray-400 hover:text-white text-xs sm:text-sm transition">
+                <Link href="https://www.linkedin.com/in/photography-tours-and-travels-b3434612b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white text-xs sm:text-sm transition">
                   LinkedIn
                 </Link>
               </p>
@@ -175,10 +175,19 @@ const Footer = () => {
               </p>
 
               <p className="cursor-pointer text-sm text-white/80 hover:text-white">
-                <Link href="/wechat" className="text-gray-400 hover:text-white text-xs sm:text-sm transition">
+                <Link href="/wechat" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white text-xs sm:text-sm transition">
                   WeChat
                 </Link>
               </p>
+
+              <p className="cursor-pointer text-sm text-white/80 hover:text-white">
+                <Link href=" https://www.tiktok.com/@purnalatestversion?_r=1&_t=ZS-9BqJr1B5o0a" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white text-xs sm:text-sm transition">
+                  Tiktok
+                </Link>
+              </p>
+
+             
+
             </div>
           </div>
         </div>
