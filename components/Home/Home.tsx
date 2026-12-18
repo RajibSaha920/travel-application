@@ -10,6 +10,9 @@ import ContactSection from './ContactSection/ContactSection'
 import AOS from 'aos';
 import 'aos/dist/aos.css'; // You can also use <link> for styles
 
+  
+    
+
 const Home = () => {
   React.useEffect(() => {
     const initAOS = async () => {
